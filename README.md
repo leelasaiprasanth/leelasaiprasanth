@@ -1,8 +1,20 @@
-```ℓєєℓα ѕαι ρяαѕαηтн``` Software Engineer & Artist 
+<div align="center">
 
-![X (formerly Twitter) URL](https://img.shields.io/twitter/url?url=https%3A%2F%2Fx.com%2Fleelasaiprasant&style=social)
-![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCcOKvJQPnHXSbP_CUc1YSkQ)
+# Leela Sai Prasanth
 
-- 🧰 I build with:  `React`, `Next.js`, `Tailwind`, `Django`, `JavaScript`...
-- 🖥 I Design : `Motion Graphics`, `Abstract Art`, `Logo Desings`...
-- ⚡ I enjoy photography, arts...♨_♨
+**Software Engineer · Artist**
+
+Building web applications and backend services.  
+Exploring Java, Spring Boot, Angular, and thoughtful software design.
+
+[Website](https://b-lsp.dev) · [LinkedIn](https://www.linkedin.com/in/leelasaiprasanth/) · [ArtStation](https://artstation.com/leela_sai_prasanth) · [Behance](https://behance.net/leelasabheeset)
+
+</div>
+
+---
+
+### A little about me
+
+I enjoy turning ideas into useful software and learning how systems work under the hood. My recent projects explore Java and Spring Boot, alongside Angular and TypeScript.
+
+Outside of code, I’m into visual art, motion design, and photography.
